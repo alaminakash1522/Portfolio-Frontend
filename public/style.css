@@ -1,0 +1,521 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.header_wrapper{
+  background: white;
+  position: sticky;
+  top: 0;
+  height: 80px;
+  z-index: 1;
+}
+.header {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.top_menu {
+  display: flex;
+  justify-content: space-between;
+}
+.menu p {
+  color: #555;
+}
+.main_body {
+  overflow: auto;
+  display: grid;
+  grid-template-columns: 20% 80%; /* 20% width for the first column, 80% for the second */
+  /* gap: 10px; */
+}
+#logo > svg{
+  width:200px;
+  height:100px; 
+}
+
+/**********Left Menu*******/
+.left_menu {
+  padding-left: 50px;
+  display: inline-block;
+  z-index: 1;
+}
+
+.left_menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+}
+
+.left_menu li {
+  position: relative;
+}
+.left_menu li ::before {
+  content: "\f111";
+  margin-right: 10px;
+  font-family: "Font Awesome 5 Free";
+  font-size: 10px;
+}
+
+.left_menu a {
+  text-decoration: none;
+  color: #555;
+  color: #555;
+  font-family: Montserrat;
+}
+
+/*******Handling Section Animation********/
+.section_list{
+  position: relative;
+}
+.section{
+  position:sticky;
+  top: 0;
+  overflow: hidden;
+  height: 100vh;
+  text-align: center;
+}
+.section:nth-child(even){
+  background-color: #fff;
+}
+
+/*********Banner Area**********/
+#avatar-container{
+  width: 400px;
+  height: 400px;
+  margin: 0 auto;
+}
+.banner_top {
+  display: flex;
+}
+.banner_top_left {
+  margin-right: 200px;
+}
+.banner_top_left h2 {
+  font-size: 70px;
+  margin-top: 0px;
+  color: #555;
+  font-family: Montserrat;
+  text-align: left;
+}
+
+.banner_top_left a {
+  text-decoration: none;
+  color: #555;
+  position: relative;
+  z-index: 99;
+  font-size: 25px;
+  font-family: Montserrat;
+}
+.banner_top_left a::before {
+  position: absolute;
+  width: 108px;
+  height: 30px;
+  top: 0px;
+  background: #ffa500;
+  content: "";
+  z-index: -1;
+  left: 20px;
+}
+.border {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  height: 2px;
+  background-color: #282828;
+  position: relative;
+}
+.border::before {
+  position: absolute;
+  width: 50px;
+  height: 5px;
+  background: #ffa500;
+  content: "";
+  left: 50px;
+}
+.team_members {
+  display: flex;
+  justify-content: space-around;
+}
+
+.member {
+  display: flex;
+}
+
+.member img {
+  width: 150px;
+}
+
+.member h3 {
+  margin: 0;
+  padding-top: 40px;
+  padding-left: 20px;
+  font-family: Montserrat;
+  text-align: left;
+}
+
+.member p {
+  margin: 0;
+  padding-left: 20px;
+  font-family: Montserrat;
+}
+
+
+/*********Work Area*********/
+.Work_area{
+  background-color: white;
+  padding: 20px 20px;
+}
+.myHead h1 {
+  text-align: center;
+  margin: 20px 0px;
+  font-family: Montserrat;
+  color: #555;
+  margin-top: 30px;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.gallery {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-auto-rows: 200px;
+  grid-auto-flow: dense;
+  margin-top: 30px;
+}
+.image-container {
+  position: relative;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.image-container > span {
+  position: absolute;
+  text-align: center;
+  background: #555;
+  width: 100%;
+  height: 100%;
+  padding-top: 25px;
+  color: black;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+  top: 0;
+  left: -100%;
+}
+.image-container:hover > span {
+  left: 0%;
+}
+.image-container > span > p {
+  margin-bottom: 22px;
+  padding: 0px 10px;
+  font-family: Montserrat;
+}
+.image-container > span > a {
+  color: black;
+  text-decoration: none;
+  padding: 10px;
+  background: orange;
+  border-radius: 13px;
+  font-family: Montserrat;
+}
+.image-container img {
+  width: 100%;
+}
+.gallery > div > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/*********About Us Area********/
+.About_us_area{
+  background-color: white;
+  padding: 10px 0px;
+}
+.aboutus_head {
+  text-align: center;
+}
+.aboutus_head h1 {
+  font-family: Montserrat;
+  color: #555;
+  font-size: 40px;
+}
+.about_us_top {
+  display: flex;
+}
+.about_us_top_left h1 {
+  font-family: Montserrat;
+  font-size: 55px;
+  color: #555;
+  text-align: left;
+}
+.about_us_top_right img {
+  filter: hue-rotate(180deg) saturate(200%);
+  width: 400px;
+  margin-left: 150px;
+}
+.about_us_bottom {
+  display: flex;
+  margin-top: -15px;
+}
+.about_us_single {
+  border: 15px solid #ffa500;
+  margin-right: 20px;
+  width: 150px;
+  height: 75px;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+.about_us_single img {
+  width: 100%;
+  height: 100%;
+}
+.about_us_single p {
+  position: absolute;
+  z-index: 999;
+  color: white;
+  bottom: -38px;
+  font-family: Montserrat;
+  left: 0;
+  font-weight: 600;
+}
+#modal{
+  display: unset;
+}
+.about_modal{
+  transition: all 0.3s ease-in-out;
+  display: none;
+  background: #555;
+  height: inherit;
+  color: black;
+  position: absolute;
+  top: -122px;
+  left: -12px;
+  width: 300px;
+  padding: 10px;
+}
+.about_modal h4{
+  margin-top: -7px;
+  font-family: Montserrat;
+}
+.about_modal p{
+  position: unset;
+  line-height: 1;
+  margin-top: -21px;
+  font-weight: 300;
+}
+
+/*********Our Location Area*********/
+.ourLocation_area {
+  height: calc(100vh - 100px);
+  background-image: url("images/contact-visual.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 10px 0px;
+  position: relative;
+}
+.modal {
+  padding: 50px 50px;
+  text-align: center;
+  background-color: #fae6cc;
+  box-shadow: 0 0 30px 0 rgba(255, 255, 255, 0.75);
+  display: inline-block;
+  position: absolute;
+  left: 60%;
+  top: 60%;
+  transform: translate(-60%, -60%);
+}
+.content p {
+  font-family: Montserrat;
+  color: white;
+  margin: 5px;
+}
+.content a {
+  font-family: Montserrat;
+  color: white;
+  line-height: 25px;
+  text-decoration: none;
+}
+.social {
+}
+.facebook {
+  line-height: 10px;
+  background-color: #f6c56a;
+  padding: 10px;
+  line-height: 50px !important;
+}
+.linkedin {
+  line-height: 10px;
+  background-color: #ea4c89;
+  padding: 10px;
+  line-height: 50px !important;
+}
+.indeed {
+  line-height: 10px;
+  background-color: #febc41;
+  padding: 10px;
+  line-height: 50px !important;
+}
+
+
+/*****Contact Us Area*****/
+.contact-us{
+  background-color: white;
+  padding: 30px 0px;
+}
+.contact-us h1 {
+  font-weight: normal;
+  font-size: 4em;
+  font-family: Montserrat;
+  margin: 0 auto;
+  width: 500px;
+  color: #f90;
+  text-align: center;
+  margin-top: -15px;
+}
+/* Animation webkit */
+@-webkit-keyframes myfirst {
+  0% {
+    margin-left: -235px;
+  }
+  90% {
+    margin-left: 100%;
+  }
+  100% {
+    margin-left: 100%;
+  }
+}
+
+/* Animation */
+@keyframes myfirst {
+  0% {
+    margin-left: -235px;
+  }
+  70% {
+    margin-left: 100%;
+  }
+  100% {
+    margin-left: 100%;
+  }
+}
+
+.fish {
+  background-image: url("images/fish.png");
+  width: 235px;
+  height: 104px;
+  margin-left: -235px;
+  position: absolute;
+  animation: myfirst 24s;
+  -webkit-animation: myfirst 24s;
+  animation-iteration-count: infinite;
+  -webkit-animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  -webkit-animation-timing-function: linear;
+}
+
+#fish {
+  top: 120px;
+}
+
+#fish2 {
+  top: 260px;
+  animation-delay: 12s;
+  -webkit-animation-delay: 12s;
+}
+.contact-us header {
+  height: 135px;
+  background: url("images/golf.png") repeat-x bottom;
+}
+#form {
+  height: 100%;
+  background-color: #98d4f3;
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 50px;
+  text-align: left;
+}
+.contact-us form {
+  margin: 0 auto;
+  width: 500px;
+  padding-top: 40px;
+  color: white;
+  position: relative;
+}
+.contact-us label,
+input,
+textarea {
+  display: block;
+}
+.contact-us input,
+textarea {
+  width: 500px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  padding: 10px;
+  font-family: Montserrat;
+  font-size: 1em;
+  color: #676767;
+  transition: border 0.5s;
+  -webkit-transition: border 0.5s;
+  -moz-transition: border 0.5s;
+  -o-transition: border 0.5s;
+  border: solid 3px #98d4f3;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.contact-us input:focus,
+textarea:focus {
+  border: solid 3px #77bde0;
+}
+
+.contact-us textarea {
+  height: 100px;
+  resize: none;
+  overflow: auto;
+}
+.contact-us input[type="submit"] {
+  background-color: #f90;
+  color: white;
+  height: 50px;
+  cursor: pointer;
+  margin-top: 30px;
+  font-size: 1.29em;
+  font-family: Montserrat;
+  -webkit-transition: background-color 0.5s;
+  -moz-transition: background-color 0.5s;
+  -o-transition: background-color 0.5s;
+  transition: background-color 0.5s;
+}
+
+.contact-us input[type="submit"]:hover {
+  background-color: #e58f0e;
+}
+.contact-us label {
+  font-size: 1.5em;
+  margin-top: 20px;
+  padding-left: 20px;
+  font-family: Montserrat;
+}
+.formgroup,
+.formgroup-active,
+.formgroup-error {
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 10.5%;
+  transition: background-image 0.7s;
+  -webkit-transition: background-image 0.7s;
+  -moz-transition: background-image 0.7s;
+  -o-transition: background-image 0.7s;
+  width: 566px;
+  padding-top: 2px;
+}
+input, textarea, label {
+  user-select: text;
+  pointer-events: auto;
+}
